@@ -1,0 +1,16 @@
+{
+    "Model": "XGBoost",
+    "Model Version": "IT7207-XGBoost-v1",
+    "Threshold": 0.3,
+    "Test Records": 1500,
+    "Accuracy": 0.986,
+    "Precision": 0.8409090909090909,
+    "Recall": 0.7254901960784313,
+    "F1-score": 0.7789473684210526,
+    "ROC-AUC": 0.9803380289313793,
+    "Average Precision": 0.8359712698282545,
+    "True Negatives": 1442,
+    "False Positives": 7,
+    "False Negatives": 14,
+    "True Positives": 37
+}
