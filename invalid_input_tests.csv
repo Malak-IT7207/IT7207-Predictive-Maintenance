@@ -1,0 +1,5 @@
+Test Case,Expected Result,Actual Result,Status
+Missing field,Rejected,Missing field: Torque [Nm],PASS
+Unsupported Type,Rejected,"Unsupported Type. Use L, M or H.",PASS
+Non-numeric value,Rejected,Non-numeric value: Air temperature [K],PASS
+Non-finite value,Rejected,Non-finite value: Torque [Nm],PASS

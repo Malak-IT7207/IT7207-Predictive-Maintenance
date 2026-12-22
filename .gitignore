@@ -1,0 +1,14 @@
+.env
+.env.*
+.aws/
+*.pem
+*.ppk
+*.key
+*.zip
+*.docx
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+prepared_data/
+.DS_Store

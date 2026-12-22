@@ -1,0 +1,7 @@
+Case,Record Index,Type,Air temperature [K],Process temperature [K],Rotational speed [rpm],Torque [Nm],Tool wear [min],Expected Class,Predicted Class,Model Score,Model Version,Response Time (ms),Input Accepted,Correct Prediction
+1,1529,L,298.1,309.0,1557,36.0,56,0,0,0.000633598945569247,IT7207-XGBoost-v1,21.25,True,True
+2,8572,M,297.7,308.5,1559,35.2,127,0,0,0.0006255756015889347,IT7207-XGBoost-v1,12.6,True,True
+3,4330,L,301.5,309.8,1549,38.5,81,0,0,0.0008454540511593223,IT7207-XGBoost-v1,14.84,True,True
+4,1391,L,298.9,310.2,2737,8.8,142,1,1,0.9785270690917969,IT7207-XGBoost-v1,18.66,True,True
+5,3829,H,302.3,310.9,1366,48.4,130,1,1,0.7087488770484924,IT7207-XGBoost-v1,16.37,True,True
+6,926,L,295.6,306.1,1372,55.6,215,1,1,0.9374470710754395,IT7207-XGBoost-v1,13.08,True,True

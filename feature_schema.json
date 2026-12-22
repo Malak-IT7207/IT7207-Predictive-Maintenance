@@ -1,0 +1,46 @@
+{
+    "original_features": [
+        "Type",
+        "Air temperature [K]",
+        "Process temperature [K]",
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Tool wear [min]"
+    ],
+    "processed_features": [
+        "Type_H",
+        "Type_L",
+        "Type_M",
+        "Air temperature [K]",
+        "Process temperature [K]",
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Tool wear [min]"
+    ],
+    "target": "Machine failure",
+    "units": {
+        "Type": [
+            "L",
+            "M",
+            "H"
+        ],
+        "Air temperature [K]": "Kelvin",
+        "Process temperature [K]": "Kelvin",
+        "Rotational speed [rpm]": "rpm",
+        "Torque [Nm]": "Nm",
+        "Tool wear [min]": "Minutes"
+    },
+    "preprocessing": {
+        "encoding": "OneHotEncoder",
+        "categories": [
+            "H",
+            "L",
+            "M"
+        ],
+        "handle_unknown": "error",
+        "numerical_scaling": false,
+        "fitted_on": "Training data only"
+    },
+    "random_state": 42,
+    "dataset_checksum": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e"
+}
